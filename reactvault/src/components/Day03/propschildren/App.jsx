@@ -1,4 +1,4 @@
-import Box from "./components/box"
+import Box from "./components/Box"
 import Products from "./components/Products"
 import Input from "./components/Input"
 import Cards from "./components/Cards"

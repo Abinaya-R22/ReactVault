@@ -1,4 +1,4 @@
-import AppRoutes from "./Routes/AppRoutes"
+import AppRoutes from "./routes/AppRoutes"
 
 const App=()=>{
 return(<>
